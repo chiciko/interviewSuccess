@@ -1,0 +1,18 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/TestPage",
+    "pages/LoginPage",
+    "pages/SocketAI",
+    "pages/QuestionPage",
+    "pages/WebPage",
+    "pages/SearchPage",
+    "pages/SearchPage2",
+    "pages/ClockInPage",
+    "pages/StudyTimePage",
+    "pages/StudyTimePage2",
+    "pages/WordPage",
+    "pages/AudioPage",
+    "pages/AnimateToExample"
+  ]
+}
