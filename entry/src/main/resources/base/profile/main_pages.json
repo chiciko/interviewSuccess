@@ -13,6 +13,7 @@
     "pages/StudyTimePage2",
     "pages/WordPage",
     "pages/AudioPage",
-    "pages/AnimateToExample"
+    "pages/AnimateToExample",
+    "pages/RDBPage"
   ]
 }
