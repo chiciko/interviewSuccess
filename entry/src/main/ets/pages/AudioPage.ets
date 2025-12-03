@@ -171,7 +171,10 @@ struct AudioPage {
         this.playRecord()
 
       })
-      Button('').onClick((event: ClickEvent) => {
+      Button('数据库页面').onClick((event: ClickEvent) => {
+        this.getUIContext().getRouter().pushUrl({
+          url:'pages/RDBPage'
+        })
 
       })
       Button().onClick((event: ClickEvent) => {
