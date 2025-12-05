@@ -25,7 +25,7 @@ export default class EntryAbility extends UIAbility {
     AppStorage.setOrCreate('Context',this.context)
 
 
-    windowStage.loadContent('pages/Index', (err) => {
+    windowStage.loadContent('pages/TaskPage', (err) => {
       windowStage.getMainWindowSync().getUIContext().setKeyboardAvoidMode(KeyboardAvoidMode.RESIZE)
 
       if (err.code) {

@@ -2,6 +2,7 @@ import { User } from '../../models'
 import { auth } from './Auth'
 import { http } from './Http'
 import { promptAction, router } from '@kit.ArkUI'
+import { relationalStore } from '@kit.ArkData'
 
 export * from './Logger'
 export * from './FullScreen'
@@ -31,6 +32,7 @@ interface ClockInRes{
   clockinNumbers:number
 }
 
+
 export const requestClockIn = async ()=>{
   const user = auth.getUser() as User
   if (user.token) {
@@ -44,4 +46,13 @@ export const requestClockIn = async ()=>{
   }else{
     router.pushUrl({url:'pages/LoginPage'})
   }
+}
+
+export interface AudioItem extends relationalStore.ValuesBucket{
+  id:number,
+  user_id:string,
+  name:string,
+  path:string,
+  duration:number,
+  size:number
 }

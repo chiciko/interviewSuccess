@@ -5,16 +5,23 @@ import { media } from '@kit.MediaKit';
 import { fileIo } from '@kit.CoreFileKit';
 import { audio } from '@kit.AudioKit';
 import uiEffect from '@ohos.graphics.uiEffect';
+import { AudioItemComp } from '../views/AudioItemComp';
+import { audioDB } from '../commons/utils/AudioDB';
+import taskpool from '@ohos.taskpool';
 
 
 @Component
 struct VoiceProgress {
+
+
+
+
   @Prop
   @Watch('onChange')
   voiceNumber:number
   @State
   per:number = 0
-
+  
 
   onChange(){
     this.getUIContext().animateTo({duration:200},()=>{
@@ -63,6 +70,7 @@ struct AudioPage {
   aboutToAppear(): void {
     this.checkPermission()
   }
+
 
 
 
@@ -155,6 +163,14 @@ struct AudioPage {
   build() {
     Column() {
       VoiceProgress({voiceNumber:this.voiceNumber})
+
+      AudioItemComp({name:'123',duration:23,size1:1})
+      List(){
+        // ForEach(audioDB.queryDB(),()=>{
+        //
+        // })
+
+      }
 
       Button('打开动画').onClick((event: ClickEvent) => {
         this.getUIContext().getRouter().pushUrl({url:'pages/AnimateToExample'})

@@ -14,6 +14,7 @@
     "pages/WordPage",
     "pages/AudioPage",
     "pages/AnimateToExample",
-    "pages/RDBPage"
+    "pages/RDBPage",
+    "pages/TaskPage"
   ]
 }
