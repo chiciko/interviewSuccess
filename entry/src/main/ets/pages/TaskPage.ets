@@ -111,6 +111,10 @@ struct TaskPage {
       Button('测试priority').onClick((event: ClickEvent) => {
         this.checkPriority()
       })
+
+      Button('取消执行队列').onClick((event: ClickEvent) => {
+        taskpool.cancel(this.taskArray[30])
+      })
       List(){
         ForEach(this.priorityResult,(item:string)=>{
           ListItem(){
